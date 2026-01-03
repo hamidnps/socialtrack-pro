@@ -1,0 +1,50 @@
+import React from 'react';
+
+const Team = () => {
+  return (
+    <div className="space-y-6">
+      <div className="bg-white dark:bg-gray-800 rounded-lg shadow p-6">
+        <h1 className="text-3xl font-bold text-gray-900 dark:text-white mb-2">
+          Team Members
+        </h1>
+        <p className="text-gray-600 dark:text-gray-300">
+          Manage your team and track performance.
+        </p>
+      </div>
+
+      <div className="bg-white dark:bg-gray-800 rounded-lg shadow p-6">
+        <div className="text-center py-12">
+          <i className="fas fa-users text-6xl text-gray-300 dark:text-gray-600 mb-4"></i>
+          <h3 className="text-lg font-medium text-gray-900 dark:text-white mb-2">
+            Team Management (Admin Only)
+          </h3>
+          <p className="text-gray-500 dark:text-gray-400">
+            Admin users can manage team members, view performance metrics, and assign roles.
+          </p>
+          <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-gray-600 dark:text-gray-400">
+            <div className="bg-gray-50 dark:bg-gray-700 rounded-lg p-4">
+              <h4 className="font-semibold mb-2">User Management</h4>
+              <ul className="space-y-1">
+                <li>• Add new team members</li>
+                <li>• Edit user profiles</li>
+                <li>• Assign roles and permissions</li>
+                <li>• Deactivate accounts</li>
+              </ul>
+            </div>
+            <div className="bg-gray-50 dark:bg-gray-700 rounded-lg p-4">
+              <h4 className="font-semibold mb-2">Performance Tracking</h4>
+              <ul className="space-y-1">
+                <li>• Completion rates</li>
+                <li>• Activity levels</li>
+                <li>• Time tracking</li>
+                <li>• Productivity metrics</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Team;
